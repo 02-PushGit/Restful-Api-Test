@@ -1,0 +1,6 @@
+@Restful_Api_Test_HostAddress = http://localhost:5136
+
+GET {{Restful_Api_Test_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

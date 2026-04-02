@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Restful-Api-Test", "Restful-Api-Test\Restful-Api-Test.csproj", "{B43BC2DC-B07F-4A60-AFA8-9232DF1C7D5C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B43BC2DC-B07F-4A60-AFA8-9232DF1C7D5C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B43BC2DC-B07F-4A60-AFA8-9232DF1C7D5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B43BC2DC-B07F-4A60-AFA8-9232DF1C7D5C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B43BC2DC-B07F-4A60-AFA8-9232DF1C7D5C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2C20EBCA-CFEF-4CA8-9468-BF0B7D37800E}
+	EndGlobalSection
+EndGlobal
